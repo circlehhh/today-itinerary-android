@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="surface_light">#DEDFE2</color>
+    <color name="text_light">#1D1D1F</color>
+    <color name="muted_light">#6E6E75</color>
+    <color name="accent">#3291FF</color>
+    <color name="launcher_bg">#E7E9EE</color>
+</resources>

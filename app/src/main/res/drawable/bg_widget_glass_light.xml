@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 小部件玻璃近似：半透明磨砂、圆角、顶部高光。没有网页那种实时折射。 -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <corners android:radius="28dp" />
+            <solid android:color="#66F9FAFC" />
+            <stroke
+                android:width="1dp"
+                android:color="#E6FFFFFF" />
+        </shape>
+    </item>
+    <item
+        android:height="22dp"
+        android:gravity="top"
+        android:left="10dp"
+        android:right="10dp"
+        android:top="1dp">
+        <shape android:shape="rectangle">
+            <corners android:radius="14dp" />
+            <gradient
+                android:angle="270"
+                android:endColor="#00FFFFFF"
+                android:startColor="#99FFFFFF" />
+        </shape>
+    </item>
+</layer-list>
